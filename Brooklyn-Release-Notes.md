@@ -36,7 +36,7 @@ Spring Cloud Stream is also part of the Camden release train of Spring Cloud, so
      <dependency>
        <groupId>org.springframework.cloud</groupId>
        <artifactId>spring-cloud-dependencies</artifactId>
-       <version>Camden.BUILD-SNAPSHOT</version>
+       <version>Camden.M1</version>
        <type>pom</type>
        <scope>import</scope>
      </dependency>
