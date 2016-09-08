@@ -10,9 +10,9 @@ The most important aspect of upgrading from Spring Cloud Stream 1.0 is the switc
 
 The following components are part of the release train:
 
-* Spring Cloud Stream 1.1.0.M1 - includes the core components and Binder SPI
-* Spring Cloud Stream Kafka Binder 1.1.0.M1
-* Spring Cloud Stream Rabbit Binder 1.1.0.M1
+* Spring Cloud Stream 1.1.0.RC1 - includes the core components and Binder SPI
+* Spring Cloud Stream Kafka Binder 1.1.0.RC2
+* Spring Cloud Stream Rabbit Binder 1.1.0.RC1
 
 The preferred usage for the release train is by adding `spring-cloud-stream-dependencies` as part of the `dependencyManagement` section of your POM (or by using the dependency management gradle plugin).
 
