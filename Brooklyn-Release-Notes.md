@@ -35,7 +35,7 @@ The preferred usage for the release train is by adding `spring-cloud-stream-depe
 </dependencyManagement>
 ```
 
-Spring Cloud Stream is also part of the Camden release train of Spring Cloud, so you can use the Camden BOM as well.
+Spring Cloud Stream is also part of the Camden release train of Spring Cloud, so you can use the Camden BOM instead as well.
 
 ```
 <dependencyManagement>
@@ -43,7 +43,7 @@ Spring Cloud Stream is also part of the Camden release train of Spring Cloud, so
      <dependency>
        <groupId>org.springframework.cloud</groupId>
        <artifactId>spring-cloud-dependencies</artifactId>
-       <version>Camden.M1</version>
+       <version>Camden.RELEASE</version>
        <type>pom</type>
        <scope>import</scope>
      </dependency>
