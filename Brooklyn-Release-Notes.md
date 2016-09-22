@@ -2,7 +2,7 @@ This page contains release notes for the Brooklyn release train of Spring Cloud 
 
 ## What is new in Spring Cloud Stream Brooklyn.RELEASE ?
 
-At a high level, the release introduces the following new features:
+At a high level, `Brooklyn.RELEASE` introduces the following new features:
 
 * Support for Apache Kafka 0.9 and 0.10 (Apache Kafka 0.8.x users must use 1.0)
 * Schema Registry support
@@ -60,4 +60,5 @@ Should you need to do so, you can always start the context returned by `SpringAp
 
 #### Kafka Acknowledgments
 
-The fully qualified name of the Kafka Acknowledgment class has changed from 
+Due to upgrading from Spring Integration Kafka 1.3.x to Spring Kafka 1.x and Spring Integration Kafka 2.x The fully qualified name of the Kafka Acknowledgment class has changed from `org.springframework.integration.kafka.listener.Acknowledgment` to `org.springframework.kafka.support.Acknowledgment`. 
+Make sure that you operate the necessary changes in your code.
